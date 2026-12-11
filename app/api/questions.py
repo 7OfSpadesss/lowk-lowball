@@ -1,10 +1,16 @@
 import random
 
 import fastapi
+from fastapi import HTTPException
 
 from app.utils.loader import load_formatter, load_json
 
 router = fastapi.APIRouter(prefix='/question')
+
+@router.get('/count')
+def count_question():
+    count =  load_json(path="data/questions.json")[-1]["id"]
+    return {"count": count}
 
 @router.get('/random')
 def random_question():
@@ -14,9 +20,4 @@ def random_question():
 def get_question(id: int):
     if any(q["id"] == id for q in load_json(path="data/questions.json")):
         return load_formatter(id=id, path="data/questions.json")
-    return {'detail': 'Cannot find the id'}
-
-@router.get('/count')
-def count_question():
-    count =  load_json(path="data/questions.json")[-1]["id"]
-    return {"count": count}
+    raise HTTPException(status_code=404, detail='question not found')
