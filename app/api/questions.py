@@ -10,7 +10,7 @@ router = fastapi.APIRouter(prefix='/question')
 
 @router.get('/count')
 def count_question():
-    count =  load_json(path="data/questions.json")[-1]["id"]
+    count =  len(load_json(path="data/questions.json"))
     return {"count": count}
 
 @router.get('/random', response_model=Question)
