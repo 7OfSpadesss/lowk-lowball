@@ -3,8 +3,8 @@ import random
 import fastapi
 from fastapi import HTTPException
 
-from app.utils.loader import load_formatter, load_json
 from app.schemas import Question
+from app.utils.loader import load_formatter, load_json
 
 router = fastapi.APIRouter(prefix='/question')
 
