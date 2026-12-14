@@ -1,4 +1,4 @@
-[ 
+[
     {
         "id": 0,
         "op_1": "Live underwater",
@@ -8,5 +8,30 @@
         "id": 1,
         "op_1": "Read minds",
         "op_2": "See the future"
+    },
+    {
+        "id": 2,
+        "op_1": "Know the exact date you'll die",
+        "op_2": "Know the exact cause, but not when"
+    },
+    {
+        "id": 3,
+        "op_1": "Have your search history read at your funeral",
+        "op_2": "Have your group chats read at your wedding"
+    },
+    {
+        "id": 4,
+        "op_1": "Be the only one laughing at a funeral",
+        "op_2": "Be the only one sobbing at a birthday party"
+    },
+    {
+        "id": 5,
+        "op_1": "Get a 'we need to talk' text from your boss at 11pm",
+        "op_2": "Get a 'lol nvm' after a 3-paragraph apology you already sent"
+    },
+    {
+        "id": 6,
+        "op_1": "Find out your life is a simulation run by unpaid interns",
+        "op_2": "Find out there's no simulation and this was all your own choices"
     }
 ]
