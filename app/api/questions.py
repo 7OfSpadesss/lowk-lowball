@@ -4,7 +4,7 @@ import fastapi
 from fastapi import HTTPException
 
 from app.schemas import Question
-from app.utils.loader import load_formatter, load_json
+from app.utils.loader import load_json
 
 router = fastapi.APIRouter(prefix='/question')
 
@@ -19,6 +19,7 @@ def random_question():
 
 @router.get('/{id}', response_model=Question)
 def get_question(id: int):
-    if any(q["id"] == id for q in load_json(path="data/questions.json")):
-        return load_formatter(id=id, path="data/questions.json")
+    for i in load_json(path="data/questions.json"):
+        if i["id"] == id:
+            return i
     raise HTTPException(status_code=404, detail='question not found')
