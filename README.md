@@ -13,6 +13,7 @@ The api will be up at `http://127.0.0.1:8000` (docs at `/docs`).
 - `GET /question/random` - returns a random question
 - `GET /question/{id}` - returns a question by id
 - `GET /question/count` - returns how many questions there are
+- `GET /health` - returns `{"status": "ok"}`
 
 ## Question format
 Questions live in `data/questions.json` and look like this:
