@@ -1,37 +1,502 @@
 [
-    {
-        "id": 0,
-        "op_1": "Live underwater",
-        "op_2": "Live in space"
-    },
-    {
-        "id": 1,
-        "op_1": "Read minds",
-        "op_2": "See the future"
-    },
-    {
-        "id": 2,
-        "op_1": "Know the exact date you'll die",
-        "op_2": "Know the exact cause, but not when"
-    },
-    {
-        "id": 3,
-        "op_1": "Have your search history read at your funeral",
-        "op_2": "Have your group chats read at your wedding"
-    },
-    {
-        "id": 4,
-        "op_1": "Be the only one laughing at a funeral",
-        "op_2": "Be the only one sobbing at a birthday party"
-    },
-    {
-        "id": 5,
-        "op_1": "Get a 'we need to talk' text from your boss at 11pm",
-        "op_2": "Get a 'lol nvm' after a 3-paragraph apology you already sent"
-    },
-    {
-        "id": 6,
-        "op_1": "Find out your life is a simulation run by unpaid interns",
-        "op_2": "Find out there's no simulation and this was all your own choices"
-    }
+  {
+    "id": 0,
+    "op_1": "Be haunted by a ghost that only critiques your outfits",
+    "op_2": "Be haunted by a ghost that only spoils every movie ending"
+  },
+  {
+    "id": 1,
+    "op_1": "Die in a way that becomes a weirdly specific Wikipedia article",
+    "op_2": "Die in a way that becomes a cautionary tale in a safety video"
+  },
+  {
+    "id": 2,
+    "op_1": "Have your last words autocorrected into nonsense",
+    "op_2": "Have your last words become a motivational quote on LinkedIn"
+  },
+  {
+    "id": 3,
+    "op_1": "Attend your own funeral as a ghost and hear everyone's honest opinion",
+    "op_2": "Attend your own funeral as a ghost and watch your family fight over your stuff"
+  },
+  {
+    "id": 4,
+    "op_1": "Have your obituary written by your ex",
+    "op_2": "Have your obituary written by your boss"
+  },
+  {
+    "id": 5,
+    "op_1": "Be reincarnated as a houseplant in a forgetful office",
+    "op_2": "Be reincarnated as a pigeon with a vendetta"
+  },
+  {
+    "id": 6,
+    "op_1": "Find out your ancestors are disappointed in you",
+    "op_2": "Find out your descendants will be disappointed in you"
+  },
+  {
+    "id": 7,
+    "op_1": "Learn the exact date of your death but it's a Tuesday",
+    "op_2": "Learn the cause of your death but it's 'something embarrassing'"
+  },
+  {
+    "id": 8,
+    "op_1": "Have your browser tabs restored at your funeral",
+    "op_2": "Have your cloud photos projected at your wedding"
+  },
+  {
+    "id": 9,
+    "op_1": "Be mourned by people who thought you were on vacation",
+    "op_2": "Be roasted by people who thought you were nice"
+  },
+  {
+    "id": 10,
+    "op_1": "Have your tombstone contain a typo",
+    "op_2": "Have your tombstone contain a QR code to your worst tweet"
+  },
+  {
+    "id": 11,
+    "op_1": "Have your ashes scattered at Disneyland",
+    "op_2": "Have your ashes scattered in an IKEA"
+  },
+  {
+    "id": 12,
+    "op_1": "Be a ghost stuck in the DMV",
+    "op_2": "Be a ghost stuck in airport security"
+  },
+  {
+    "id": 13,
+    "op_1": "Have your final meal be gas station sushi",
+    "op_2": "Have your final meal be airplane food"
+  },
+  {
+    "id": 14,
+    "op_1": "Have your funeral playlist be your most embarrassing music",
+    "op_2": "Have your search history read aloud at your funeral"
+  },
+  {
+    "id": 15,
+    "op_1": "Die and discover heaven is a group project",
+    "op_2": "Die and discover hell is a mandatory team-building retreat"
+  },
+  {
+    "id": 16,
+    "op_1": "Have hell's punishment be listening to your own voice notes",
+    "op_2": "Have hell's punishment be watching your own TikTok drafts"
+  },
+  {
+    "id": 17,
+    "op_1": "Discover heaven has no coffee",
+    "op_2": "Discover heaven has no Wi-Fi"
+  },
+  {
+    "id": 18,
+    "op_1": "Be reincarnated as a mosquito",
+    "op_2": "Be reincarnated as a parking ticket"
+  },
+  {
+    "id": 19,
+    "op_1": "Be reincarnated as your ex's new partner's dog",
+    "op_2": "Be reincarnated as your boss's houseplant"
+  },
+  {
+    "id": 20,
+    "op_1": "Haunt a house with a terrible HOA",
+    "op_2": "Haunt a house with a ghost who keeps laughing at you"
+  },
+  {
+    "id": 21,
+    "op_1": "Be a ghost that can only move furniture slightly",
+    "op_2": "Be a ghost that can only communicate through printer errors"
+  },
+  {
+    "id": 22,
+    "op_1": "Have your death foreshadowed by a fortune cookie",
+    "op_2": "Have your death foreshadowed by a spam email"
+  },
+  {
+    "id": 23,
+    "op_1": "Have your cause of death listed as 'user error'",
+    "op_2": "Have your cause of death listed as 'cosmic oops'"
+  },
+  {
+    "id": 24,
+    "op_1": "Have your autopsy report read aloud on a podcast",
+    "op_2": "Have your medical records turned into a true crime series"
+  },
+  {
+    "id": 25,
+    "op_1": "Have your skeleton displayed in a museum with the wrong label",
+    "op_2": "Have your skeleton used as a Halloween prop that gets stolen"
+  },
+  {
+    "id": 26,
+    "op_1": "Have your grave get more visitors than you did when alive",
+    "op_2": "Have your grave turned into a bike rack"
+  },
+  {
+    "id": 27,
+    "op_1": "Have your last words be 'hold my beer'",
+    "op_2": "Have your last words be 'watch this'"
+  },
+  {
+    "id": 28,
+    "op_1": "Have your final photo be a bad angle",
+    "op_2": "Have your final text be 'k'"
+  },
+  {
+    "id": 29,
+    "op_1": "Die at a party and everyone thinks you're asleep",
+    "op_2": "Die at work and everyone thinks you're on break"
+  },
+  {
+    "id": 30,
+    "op_1": "Be a ghost stuck at your old job",
+    "op_2": "Be a ghost stuck at your old school"
+  },
+  {
+    "id": 31,
+    "op_1": "Have your afterlife job be customer service",
+    "op_2": "Have your afterlife job be data entry"
+  },
+  {
+    "id": 32,
+    "op_1": "Become a guardian angel for someone who ignores you",
+    "op_2": "Become a guardian angel for your worst ex"
+  },
+  {
+    "id": 33,
+    "op_1": "Be allowed to haunt one person but they're a skeptic",
+    "op_2": "Be allowed to haunt one person but they're a ghost hunter"
+  },
+  {
+    "id": 34,
+    "op_1": "Have loved ones contact you through a Ouija board that misspells everything",
+    "op_2": "Have loved ones contact you through a psychic who upsells"
+  },
+  {
+    "id": 35,
+    "op_1": "Learn your family kept your weird secret",
+    "op_2": "Learn your friends kept a weirder secret"
+  },
+  {
+    "id": 36,
+    "op_1": "Find out your pet understood everything",
+    "op_2": "Find out your houseplants were judging you"
+  },
+  {
+    "id": 37,
+    "op_1": "Find out your house is haunted by a ghost who is also your landlord",
+    "op_2": "Find out your house is haunted by a ghost who does dishes but complains"
+  },
+  {
+    "id": 38,
+    "op_1": "Have a clown at your funeral",
+    "op_2": "Have an open mic at your funeral"
+  },
+  {
+    "id": 39,
+    "op_1": "Have your eulogy be a PowerPoint",
+    "op_2": "Have your eulogy be a rap battle"
+  },
+  {
+    "id": 40,
+    "op_1": "Have a casket that is comfortable but plays ads",
+    "op_2": "Have a casket with a phone charger but no outlet"
+  },
+  {
+    "id": 41,
+    "op_1": "Be buried with your phone and it keeps buzzing",
+    "op_2": "Be buried with your keys and no one knows why"
+  },
+  {
+    "id": 42,
+    "op_1": "Die and have your last Google search be 'how to get rid of a ghost'",
+    "op_2": "Die and have your last Google search be 'is it normal to see shadows'"
+  },
+  {
+    "id": 43,
+    "op_1": "Get one extra day after death but it's a Monday",
+    "op_2": "Get one extra day after death but it's your birthday and no one remembers"
+  },
+  {
+    "id": 44,
+    "op_1": "Attend one historical event but you're allergic to everything",
+    "op_2": "Attend one historical event but you're invisible and everyone smells you"
+  },
+  {
+    "id": 45,
+    "op_1": "Read one person's mind but it's your dentist",
+    "op_2": "Read one person's mind but it's your boss"
+  },
+  {
+    "id": 46,
+    "op_1": "See the future but only five seconds ahead",
+    "op_2": "See the future but only during boring meetings"
+  },
+  {
+    "id": 47,
+    "op_1": "Know when anyone lies but it only works on yourself",
+    "op_2": "Know when anyone lies but it only works on customer service"
+  },
+  {
+    "id": 48,
+    "op_1": "Talk to animals but they only ask for food",
+    "op_2": "Talk to animals but they only insult you"
+  },
+  {
+    "id": 49,
+    "op_1": "Time travel but only to awkward moments",
+    "op_2": "Time travel but only to waiting rooms"
+  },
+  {
+    "id": 50,
+    "op_1": "Teleport but always arrive mid-sentence",
+    "op_2": "Teleport but always arrive slightly wet"
+  },
+  {
+    "id": 51,
+    "op_1": "Live forever but your internet is dial-up",
+    "op_2": "Live forever but every meal is lukewarm"
+  },
+  {
+    "id": 52,
+    "op_1": "Become immortal but only your taxes are eternal",
+    "op_2": "Become immortal but only your student loans are eternal"
+  },
+  {
+    "id": 53,
+    "op_1": "Get eternal youth but your ID photo stays the same",
+    "op_2": "Get eternal youth but your browser history is public"
+  },
+  {
+    "id": 54,
+    "op_1": "Never sleep again but you're always tired",
+    "op_2": "Sleep twelve hours a day but miss everything"
+  },
+  {
+    "id": 55,
+    "op_1": "Can't feel pain but also can't taste food",
+    "op_2": "Can't feel pain but can't remember faces"
+  },
+  {
+    "id": 56,
+    "op_1": "Be invisible but only when nobody is looking",
+    "op_2": "Be invisible but only in your own home"
+  },
+  {
+    "id": 57,
+    "op_1": "Fly but only three feet off the ground",
+    "op_2": "Fly but only when nobody is watching"
+  },
+  {
+    "id": 58,
+    "op_1": "Breathe underwater but only in chlorinated pools",
+    "op_2": "Breathe underwater but only in soup"
+  },
+  {
+    "id": 59,
+    "op_1": "Survive any apocalypse but it's the one with no coffee",
+    "op_2": "Survive any apocalypse but it's the one with no toilet paper"
+  },
+  {
+    "id": 60,
+    "op_1": "Be the last person on Earth and the Wi-Fi still works but requires a password",
+    "op_2": "Be the last person on Earth and your phone battery is at one percent"
+  },
+  {
+    "id": 61,
+    "op_1": "Survive a zombie apocalypse but zombies are just aggressive salespeople",
+    "op_2": "Survive a zombie apocalypse but the zombies are your coworkers"
+  },
+  {
+    "id": 62,
+    "op_1": "Find out aliens abducted you but returned you because you were boring",
+    "op_2": "Find out aliens abducted you but returned you because you kept asking for directions"
+  },
+  {
+    "id": 63,
+    "op_1": "Learn Earth is a reality show and you're the comic relief",
+    "op_2": "Learn Earth is a reality show and you got the villain edit"
+  },
+  {
+    "id": 64,
+    "op_1": "Find out your life is a simulation and the dev is a junior intern",
+    "op_2": "Find out your life is a simulation and the dev is you from a worse timeline"
+  },
+  {
+    "id": 65,
+    "op_1": "Discover the universe is a prank and you're the punchline",
+    "op_2": "Discover the universe is a group project and you did no work"
+  },
+  {
+    "id": 66,
+    "op_1": "Ask God one question but the answer is a voicemail",
+    "op_2": "Ask God one question but the answer is a riddle"
+  },
+  {
+    "id": 67,
+    "op_1": "Read the universe's manual but it's in Comic Sans",
+    "op_2": "Read the universe's manual but it was written by legal"
+  },
+  {
+    "id": 68,
+    "op_1": "Know the meaning of life but it's 'conquer your fear of emails'",
+    "op_2": "Know the meaning of life but it's 'return your library books'"
+  },
+  {
+    "id": 69,
+    "op_1": "Get a second chance at life but you retain your worst memory",
+    "op_2": "Get a second chance at life but you retain your worst haircut"
+  },
+  {
+    "id": 70,
+    "op_1": "Undo one mistake but it's a typo",
+    "op_2": "Undo one mistake but it's a text you sent at 3 a.m."
+  },
+  {
+    "id": 71,
+    "op_1": "Relive your best day but everyone else is on autopilot",
+    "op_2": "Relive your best day but it's raining"
+  },
+  {
+    "id": 72,
+    "op_1": "Erase one memory but it's your password",
+    "op_2": "Erase one memory but it's your childhood pet"
+  },
+  {
+    "id": 73,
+    "op_1": "Hear your own thoughts as a podcast with ads",
+    "op_2": "Hear your own thoughts as a sports commentator"
+  },
+  {
+    "id": 74,
+    "op_1": "See your own death as a movie but it's a rom-com",
+    "op_2": "See your own death as a movie but it's a musical"
+  },
+  {
+    "id": 75,
+    "op_1": "Choose your death soundtrack but it's elevator music",
+    "op_2": "Choose your death soundtrack but it's your ex's ringtone"
+  },
+  {
+    "id": 76,
+    "op_1": "Die and your ghost is forced to watch your family use your passwords",
+    "op_2": "Die and your ghost is forced to watch your friends delete your browser history"
+  },
+  {
+    "id": 77,
+    "op_1": "Have your last photo used for your dating profile in the afterlife",
+    "op_2": "Have your last photo used for your passport in the afterlife"
+  },
+  {
+    "id": 78,
+    "op_1": "Have your afterlife include a mandatory performance review",
+    "op_2": "Have your afterlife include an unpaid internship"
+  },
+  {
+    "id": 79,
+    "op_1": "Be reincarnated as a housefly but you remember being human",
+    "op_2": "Be reincarnated as a goldfish with anxiety"
+  },
+  {
+    "id": 80,
+    "op_1": "Be reincarnated as a cryptid but nobody believes in you",
+    "op_2": "Be reincarnated as a meme that gets misunderstood"
+  },
+  {
+    "id": 81,
+    "op_1": "Become a ghost but your only power is making rooms slightly colder",
+    "op_2": "Become a ghost but your only power is making people think they left the stove on"
+  },
+  {
+    "id": 82,
+    "op_1": "Haunt your boss but they're into it",
+    "op_2": "Haunt your ex but they're a medium"
+  },
+  {
+    "id": 83,
+    "op_1": "Find out your family tree is a circle",
+    "op_2": "Find out your family tree is a spreadsheet with errors"
+  },
+  {
+    "id": 84,
+    "op_1": "Learn your DNA test says 'miscellaneous'",
+    "op_2": "Learn your DNA test says 'return to sender'"
+  },
+  {
+    "id": 85,
+    "op_1": "Find out your ancestors were pirates",
+    "op_2": "Find out your ancestors were accountants"
+  },
+  {
+    "id": 86,
+    "op_1": "Inherit a cursed object but it's a printer",
+    "op_2": "Inherit a cursed object but it's a Roomba"
+  },
+  {
+    "id": 87,
+    "op_1": "Inherit a family secret but it's a timeshare",
+    "op_2": "Inherit a family secret but it's a group chat"
+  },
+  {
+    "id": 88,
+    "op_1": "Get a warning label for your life but it's in tiny print",
+    "op_2": "Get a warning label for your life but it's in a language you don't speak"
+  },
+  {
+    "id": 89,
+    "op_1": "Have your life flash before your eyes but it's buffering",
+    "op_2": "Have your life flash before your eyes in 240p"
+  },
+  {
+    "id": 90,
+    "op_1": "Have your near-death experience be just a commercial break",
+    "op_2": "Have your near-death experience be a software update"
+  },
+  {
+    "id": 91,
+    "op_1": "Survive a plane crash but your luggage gets a better news story",
+    "op_2": "Survive a plane crash but your phone survives and posts about it"
+  },
+  {
+    "id": 92,
+    "op_1": "Be stranded on a desert island with your most annoying coworker",
+    "op_2": "Be stranded on a desert island with your most embarrassing playlist"
+  },
+  {
+    "id": 93,
+    "op_1": "Be trapped in a horror movie but you're the comic relief",
+    "op_2": "Be trapped in a horror movie but you're the first to go"
+  },
+  {
+    "id": 94,
+    "op_1": "Be in a murder mystery but you're the corpse",
+    "op_2": "Be in a murder mystery but you're the detective who hates questions"
+  },
+  {
+    "id": 95,
+    "op_1": "Be the final girl but the sequel is a rom-com",
+    "op_2": "Be the final girl but the sequel is a workplace comedy"
+  },
+  {
+    "id": 96,
+    "op_1": "Summon any dead celebrity but they only want to talk about their taxes",
+    "op_2": "Summon any dead celebrity but they only want to talk about their bad reviews"
+  },
+  {
+    "id": 97,
+    "op_1": "Ask a dead relative one question but they answer in riddles",
+    "op_2": "Ask a dead relative one question but they only talk about the weather"
+  },
+  {
+    "id": 98,
+    "op_1": "Attend your funeral but you're allergic to flowers",
+    "op_2": "Attend your funeral but you're stuck in the parking lot"
+  },
+  {
+    "id": 99,
+    "op_1": "Get a do-over on your last words but everyone remembers the first ones",
+    "op_2": "Get a do-over on your last words but no one is listening"
+  }
 ]
